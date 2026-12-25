@@ -2,7 +2,7 @@
 
 **An independent Yantrr Studio design and development concept.** OUTPACE is a responsive, motion-led footwear storefront built around an interactive 3D product experience. It is a fictional brand and a demonstration of frontend design, not a commissioned store or a functioning checkout.
 
-[View the live website](https://outpace-footwear.vercel.app)
+[View the live website](https://yantrrstudio.vercel.app/demos/outpace/)
 
 ![OUTPACE City Runners campaign](dist/campaign.webp)
 
