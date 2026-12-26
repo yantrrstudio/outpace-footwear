@@ -85,6 +85,6 @@ OUTPACE is a portfolio concept. Products, prices and stock are illustrative; inv
 
 Design and implementation by **Yantrr Studio**. Campaign/product visuals are original concept assets included in this repository. Three.js is distributed under its MIT license, included at [dist/three-license.txt](dist/three-license.txt). Fonts are served by Google Fonts.
 
-The repository is published for portfolio and source-code inspection. No blanket project-wide redistribution license has been added; the included third-party license continues to apply to its own library.
+**All rights reserved — portfolio inspection only.** The original project is available to review and run locally solely to evaluate Yantrr Studio's work. No further reuse, redistribution, commercial deployment or derivative works are licensed without written permission, subject to applicable law and GitHub's Terms of Service (including public-repository viewing and forking). See [LICENSE](LICENSE). Third-party licenses remain unchanged.
 
 If you enjoyed the project, feel free to star it on GitHub.
